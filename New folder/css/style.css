@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+div{
+    width: 90px;
+    height: 90px;
+    background-color: red;
+    margin-top: 50px;
+    border-radius: 50%;
+    box-shadow: 5px 5px 10px  2px rgba(206, 8, 8, 0.546);
+    position: relative;
+    animation-name: move;
+    animation-duration: 10s;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+}
+
+
+@keyframes move {
+    0%{top: 0; left: 0; }
+    10%{ top: 90px; left: 100px; transform: scale(1.7);}
+    20%{ top: 0; left: 200px; transform: scale(1) ;}
+    30%{ top:140px ;left: 300px;transform: scale(.5);}
+    40%{ top: 0;left: 400px;transform: scale(1.4);}
+    50%{top: 90px;left: 500px; transform: scale(.7);}
+    60%{top: 0;left: 600px;transform: scale(.5);}
+    70%{top: 0; left: 700px; transform: scale(1);}
+    100%{top:200 ;left: 750px;}
+}
